@@ -6,16 +6,16 @@ NovaSuite Africa développe des solutions numériques innovantes pour aider les 
 
 ## 🌍 Nos Produits
 
-### 🏪 CommercePro AI
+### 🏪 CommercePro 
 Solution intelligente de gestion commerciale.
 
-### 💊 PharmaPro AI
+### 💊 PharmaPro 
 Solution moderne de gestion de pharmacie.
 
-### 🍽️ RestoPro AI
+### 🍽️ RestoPro 
 Solution de gestion de restaurant.
 
-### 🎓 EduPro AI
+### 🎓 SmartSchool ERP Guinée
 Solution de gestion scolaire.
 
 ### 🔧 MaintenaX
